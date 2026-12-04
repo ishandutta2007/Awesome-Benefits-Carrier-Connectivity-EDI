@@ -164,13 +164,15 @@ Open-source **ANSI X12 834 parsers**, **healthcare/EDI integration engines**, **
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find **Awesome-Benefits-Carrier-Connectivity-EDI** useful for your HRIS, TPA, or healthcare EDI engineering work, please consider giving it a ⭐ on GitHub and sharing it with your team!
+Thank you for exploring **Awesome-Benefits-Carrier-Connectivity-EDI**! 🙏 If you find this directory helpful for your HRIS, TPA, or healthcare EDI engineering work, please consider giving it a ⭐ **star**, 🍴 **forking** the repository, and **sharing** it with your team.
+
+If you'd like to support ongoing curation and maintenance, you can also [☕ buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutaa2007).
 
 ---
 
