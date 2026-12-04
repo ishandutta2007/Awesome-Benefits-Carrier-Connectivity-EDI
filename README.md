@@ -6,23 +6,14 @@
 
 <div align="center">
 
+![Awesome Benefits Carrier Connectivity (EDI) Banner](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI?style=flat-square" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI?style=flat-square" alt="GitHub Forks"/></a>
+<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square" alt="Contributions Welcome"/></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT"/></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -149,3 +140,46 @@ Below is a detailed comparison of commercial Benefits Administration & Carrier C
 | **[PlanSource](https://plansource.com)** | **~$1B+ Valuation** (Acquired by Vista Equity Partners for ~$1.2B) | 🌐 Cloud benefits administration platform renowned for **PlanSource Boost**—real-time, bidirectional API integrations with major carriers (`MetLife`, `Guardian`, `Unum`, `Aflac`) plus EDI. | Real-time API carrier feeds (`Boost`) + 1,000+ `X12 834` EDI feeds & payroll integrations | **Custom PEPM pricing** (Typically **~$5–$10/employee/month** + carrier feed implementation fees) | **No permanent free tier**; guided demo and carrier connectivity assessment |
 
 | **[Businessolver](https://businessolver.com)** | **~$1B+ Valuation** (PE-backed by Warburg Pincus & Stone Point Capital) | 🧠 Enterprise benefits administration SaaS (**Benefitsolver**) featuring automated carrier EDI/API connectivity, **Sofia** AI virtual assistant, and dependent eligibility audits. | 1,000+ carrier connections (`X12 834`, APIs), COBRA, FSA/HSA, and payroll sync | **~$6–$12/employee/month** (Enterprise PEPM; tailored for mid-to-large employers, 1,000–100,000+ employees) | **No permanent free tier**; live platform demonstration upon inquiry |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Open-source **ANSI X12 834 parsers**, **healthcare/EDI integration engines**, **HL7 FHIR servers**, and **HRIS/insurance cores** for building self-hosted benefits carrier connectivity pipelines—sorted by GitHub star count (descending):
+
+| Repository | Language / Stack | Focus & Carrier Connectivity Capabilities |
+|:---|:---|:---|
+| **[apache/camel](https://github.com/apache/camel)** <a href="https://github.com/apache/camel/stargazers"><img src="https://img.shields.io/github/stars/apache/camel?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Enterprise integration framework with **HL7**, **AS2**, **SFTP**, and **EDI** components for routing carrier enrollment feeds. |
+| **[hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir)** <a href="https://github.com/hapifhir/hapi-fhir/stargazers"><img src="https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Leading open-source **HL7 FHIR R4/R5** server and client library for modern healthcare and insurance interoperability APIs. |
+| **[frappe/hrms](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python / JS | Open-source HR & Payroll suite (**Frappe HR**) managing employee benefits, deductions, and extensible carrier export hooks. |
+| **[nextgenhealthcare/connect](https://github.com/nextgenhealthcare/connect)** <a href="https://github.com/nextgenhealthcare/connect/stargazers"><img src="https://img.shields.io/github/stars/nextgenhealthcare/connect?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | **Mirth Connect** healthcare integration engine supporting **ANSI X12**, **HL7**, **SFTP**, and **REST API** carrier workflows. |
+| **[smooks/smooks](https://github.com/smooks/smooks)** <a href="https://github.com/smooks/smooks/stargazers"><img src="https://img.shields.io/github/stars/smooks/smooks?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Extensible framework for transforming **EDI / X12** messages into XML, JSON, and Java objects for carrier ETL pipelines. |
+| **[azoner/pyx12](https://github.com/azoner/pyx12)** <a href="https://github.com/azoner/pyx12/stargazers"><img src="https://img.shields.io/github/stars/azoner/pyx12?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python | HIPAA **ANSI X12** document validator and converter supporting `834` enrollment, `835`, `837`, and `270/271` transactions. |
+| **[openimis/openimis-be_py](https://github.com/openimis/openimis-be_py)** <a href="https://github.com/openimis/openimis-be_py/stargazers"><img src="https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python | Open-source health insurance and benefits administration backend with **HL7 FHIR** eligibility and enrollment support. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI&Date)
+
+---
+
+## 💖 Support
+
+If you find **Awesome-Benefits-Carrier-Connectivity-EDI** useful for your HRIS, TPA, or healthcare EDI engineering work, please consider giving it a ⭐ on GitHub and sharing it with your team!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new **Benefits Carrier Connectivity (EDI)** platforms, **ANSI X12 834** tools, or **LIMRA LDEx** resources.
+
+---
+
+## ⚖️ Disclaimer
+
+This repository is a curated informational directory. Pricing, company valuations, and star counts are approximate and subject to change—always verify directly with each vendor or repository.

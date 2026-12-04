@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Benefits Carrier Connectivity (EDI) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c3a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow2)"/>
+
+  <!-- Animated background data-flow lines (kept behind text) -->
+  <g opacity="0.35" fill="none" stroke-width="2">
+    <path d="M 60 250 C 260 190, 440 290, 660 230 S 980 180, 1140 240" stroke="url(#accentGrad)" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 75 C 280 120, 460 40, 700 90 S 980 130, 1140 70" stroke="#38bdf8" stroke-dasharray="8 8" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="140" cy="238" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="222" r="5" fill="#34d399">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (rendered last so never obscured) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="138" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Benefits Carrier Connectivity (EDI)
+    </text>
+    <rect x="340" y="156" width="520" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="192" font-size="18" font-weight="500" fill="#cbd5e1">
+      ANSI X12 834 • LIMRA LDEx • HL7 FHIR • Enterprise SaaS &amp; Open-Source Ecosystem
+    </text>
+    <text x="600" y="232" font-size="13" font-weight="600" fill="#94a3b8" letter-spacing="1.2">
+      AUTOMATED ENROLLMENT FEEDS  |  HIPAA X12 COMPLIANCE  |  CARRIER RECONCILIATION
+    </text>
+  </g>
+</svg>
