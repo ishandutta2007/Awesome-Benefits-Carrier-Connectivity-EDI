@@ -9,7 +9,7 @@
 ![Awesome Benefits Carrier Connectivity (EDI) Banner](assets/banner.svg)
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI?style=flat-square" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI?style=flat-square" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Benefits-Carrier-Connectivity-EDI?style=flat-square" alt="GitHub Forks"/></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square" alt="Contributions Welcome"/></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT"/></a>
@@ -148,17 +148,17 @@ Below is a detailed comparison of commercial Benefits Administration & Carrier C
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
 
-Open-source **ANSI X12 834 parsers**, **healthcare/EDI integration engines**, **HL7 FHIR servers**, and **HRIS/insurance cores** for building self-hosted benefits carrier connectivity pipelines—sorted by GitHub star count (descending):
+Open-source **ANSI X12 834 parsers**, **healthcare/EDI integration engines**, **HL7 FHIR servers**, and **HRIS/insurance cores** for building self-hosted benefits carrier connectivity pipelines—sorted by GitHub Stars_Count (descending):
 
 | Repository | Language / Stack | Focus & Carrier Connectivity Capabilities |
 |:---|:---|:---|
-| **[apache/camel](https://github.com/apache/camel)** <a href="https://github.com/apache/camel/stargazers"><img src="https://img.shields.io/github/stars/apache/camel?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Enterprise integration framework with **HL7**, **AS2**, **SFTP**, and **EDI** components for routing carrier enrollment feeds. |
-| **[hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir)** <a href="https://github.com/hapifhir/hapi-fhir/stargazers"><img src="https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Leading open-source **HL7 FHIR R4/R5** server and client library for modern healthcare and insurance interoperability APIs. |
-| **[frappe/hrms](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python / JS | Open-source HR & Payroll suite (**Frappe HR**) managing employee benefits, deductions, and extensible carrier export hooks. |
-| **[nextgenhealthcare/connect](https://github.com/nextgenhealthcare/connect)** <a href="https://github.com/nextgenhealthcare/connect/stargazers"><img src="https://img.shields.io/github/stars/nextgenhealthcare/connect?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | **Mirth Connect** healthcare integration engine supporting **ANSI X12**, **HL7**, **SFTP**, and **REST API** carrier workflows. |
-| **[smooks/smooks](https://github.com/smooks/smooks)** <a href="https://github.com/smooks/smooks/stargazers"><img src="https://img.shields.io/github/stars/smooks/smooks?style=social&color=white" alt="GitHub stars"/></a> | ☕ Java | Extensible framework for transforming **EDI / X12** messages into XML, JSON, and Java objects for carrier ETL pipelines. |
-| **[azoner/pyx12](https://github.com/azoner/pyx12)** <a href="https://github.com/azoner/pyx12/stargazers"><img src="https://img.shields.io/github/stars/azoner/pyx12?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python | HIPAA **ANSI X12** document validator and converter supporting `834` enrollment, `835`, `837`, and `270/271` transactions. |
-| **[openimis/openimis-be_py](https://github.com/openimis/openimis-be_py)** <a href="https://github.com/openimis/openimis-be_py/stargazers"><img src="https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white" alt="GitHub stars"/></a> | 🐍 Python | Open-source health insurance and benefits administration backend with **HL7 FHIR** eligibility and enrollment support. |
+| **[apache/camel](https://github.com/apache/camel)** <a href="https://github.com/apache/camel/stargazers"><img src="https://img.shields.io/github/stars/apache/camel?style=social&color=white" alt="GitHub_Stars"/></a> | ☕ Java | Enterprise integration framework with **HL7**, **AS2**, **SFTP**, and **EDI** components for routing carrier enrollment feeds. |
+| **[hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir)** <a href="https://github.com/hapifhir/hapi-fhir/stargazers"><img src="https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white" alt="GitHub_Stars"/></a> | ☕ Java | Leading open-source **HL7 FHIR R4/R5** server and client library for modern healthcare and insurance interoperability APIs. |
+| **[frappe/hrms](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars"/></a> | 🐍 Python / JS | Open-source HR & Payroll suite (**Frappe HR**) managing employee benefits, deductions, and extensible carrier export hooks. |
+| **[nextgenhealthcare/connect](https://github.com/nextgenhealthcare/connect)** <a href="https://github.com/nextgenhealthcare/connect/stargazers"><img src="https://img.shields.io/github/stars/nextgenhealthcare/connect?style=social&color=white" alt="GitHub_Stars"/></a> | ☕ Java | **Mirth Connect** healthcare integration engine supporting **ANSI X12**, **HL7**, **SFTP**, and **REST API** carrier workflows. |
+| **[smooks/smooks](https://github.com/smooks/smooks)** <a href="https://github.com/smooks/smooks/stargazers"><img src="https://img.shields.io/github/stars/smooks/smooks?style=social&color=white" alt="GitHub_Stars"/></a> | ☕ Java | Extensible framework for transforming **EDI / X12** messages into XML, JSON, and Java objects for carrier ETL pipelines. |
+| **[azoner/pyx12](https://github.com/azoner/pyx12)** <a href="https://github.com/azoner/pyx12/stargazers"><img src="https://img.shields.io/github/stars/azoner/pyx12?style=social&color=white" alt="GitHub_Stars"/></a> | 🐍 Python | HIPAA **ANSI X12** document validator and converter supporting `834` enrollment, `835`, `837`, and `270/271` transactions. |
+| **[openimis/openimis-be_py](https://github.com/openimis/openimis-be_py)** <a href="https://github.com/openimis/openimis-be_py/stargazers"><img src="https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white" alt="GitHub_Stars"/></a> | 🐍 Python | Open-source health insurance and benefits administration backend with **HL7 FHIR** eligibility and enrollment support. |
 
 ---
 
@@ -184,4 +184,4 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 
 ## ⚖️ Disclaimer
 
-This repository is a curated informational directory. Pricing, company valuations, and star counts are approximate and subject to change—always verify directly with each vendor or repository.
+This repository is a curated informational directory. Pricing, company valuations, and Stars_Counts are approximate and subject to change—always verify directly with each vendor or repository.
